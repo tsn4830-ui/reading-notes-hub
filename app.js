@@ -81,6 +81,19 @@ const notes = [
   },
 
   {
+    title: "健保藥品給付規定查詢",
+    category: "tools",
+    accent: "blue",
+    status: "每日自動同步健保署",
+    description:
+      "健保署「藥品給付規定（整份帶走）」433 頁 PDF 拆成 748 條，全文秒搜：成分名、商品名、條文代碼（如 5.1.3）、eGFR 等關鍵字，多字詞同時符合，SGLT2／SGLT-2 寫法都對得到；每條可直接分享連結。",
+    tags: ["健保", "給付規定", "事前審查", "藥品", "SGLT2", "GLP-1", "查詢"],
+    publicUrl: "https://drug.drtsengshihting.com/",
+    localUrl: "",
+    note: "附註：每晚自動比對健保署 PDF，連同版號不變的內容修正也會重建；申報與給付仍以健保署公告為準。",
+  },
+
+  {
     title: "腎臟與心血管風險計算器",
     category: "cardio",
     accent: "sage",

@@ -1,5 +1,17 @@
 const notes = [
   {
+    title: "40 本頂刊 AI 使用規則速查（2026）｜附官方政策查證勘誤",
+    category: "methods",
+    accent: "sage",
+    status: "投稿規範・已查證",
+    description:
+      "NEJM、Lancet、JAMA、BMJ、Nature、Science、Cell、Elsevier、Wiley、ACS、IEEE 等 40 本期刊對 AI 的規定：聲明寫在哪、能不能用 AI 畫圖、審稿能不能用 AI。原文整理自刚刚BME（2026-10-25），保留四張原圖；另於 2026-11-29 逐條對照官方政策頁，標出 Science、ACS、JAMA、Lancet 等已過時或不精確之處。",
+    tags: ["AI 使用聲明", "投稿", "ICMJE", "JAMA", "Lancet", "Nature", "Science", "Elsevier", "Wiley", "ACS", "審稿", "學術出版"],
+    publicUrl: "https://ai-journal-rules-2026.tsn4830.workers.dev/",
+    localUrl: "",
+    note: "附註：二手整理加官方頁查證，非期刊官方政策；投稿以期刊官網當日版本為準。",
+  },
+  {
     title: "Beyond A1c：CKM 病例中的門診選藥決策",
     category: "cardio",
     accent: "sage",

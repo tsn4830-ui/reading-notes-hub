@@ -155,6 +155,18 @@ const notes = [
   },
 
   {
+    title: "台中糖尿病照護距離地圖",
+    category: "cardio",
+    accent: "sage",
+    status: "237家全數定位・29區",
+    description: "在台中地圖選點，查看已定位糖尿病照護醫院、診所與方案衛生所的約略直線距離，對照高齡人口、照護院所密度、就醫與死亡率；可分享、下載CSV、GeoJSON與QGIS專案。",
+    note: "2026-11-29名單237家全數有官方參考點：36醫院、180診所、21合格衛生所。採健保地圖及臺中官方門牌；多門牌機構只採一個位置，測量日期未列，距離不是交通時間或照護涵蓋率。",
+    tags: ["台中市", "糖尿病", "照護院所", "醫院", "診所", "衛生所", "直線距離", "QGIS"],
+    publicUrl: "https://radar.drtsengshihting.com/console/accessibility/",
+    localUrl: "",
+  },
+
+  {
     title: "全國糖尿病照護院所地圖",
     category: "cardio",
     accent: "sage",

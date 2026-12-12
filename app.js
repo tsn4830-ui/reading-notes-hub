@@ -143,6 +143,18 @@ const notes = [
   },
 
   {
+    title: "營養與代謝參照・縣市環境與肥胖比較",
+    category: "cardio",
+    accent: "sage",
+    status: "台灣健康圖譜・營養專區",
+    description: "2021–2025國民營養調查的15項成人參照，可依年齡與性別查看體位、血糖、eGFR、維生素D及飲食攝取；另以2025運動現況調查比較雙縣市過重或肥胖，並列森林、空污、所得與糖尿病照護。支援互動地圖、散點、分享與CSV，保留完整原表及註腳。",
+    note: "附註：全國營養分組與縣市電話調查的年齡、量測方式不同；各來源年份分列，沒有區級營養估計。花蓮體位來源矛盾、腎功能綜合風險原表疑義保留，地區比較不代表因果。",
+    tags: ["國民營養調查", "營養", "肥胖", "糖尿病", "腎功能", "維生素D", "森林", "雙縣市比較", "公開資料"],
+    publicUrl: "https://radar.drtsengshihting.com/console/nutrition/",
+    localUrl: "",
+  },
+
+  {
     title: "全國健康與糖尿病照護圖譜",
     category: "cardio",
     accent: "sage",

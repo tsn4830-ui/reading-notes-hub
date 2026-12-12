@@ -1,5 +1,17 @@
 const notes = [
   {
+    title: "良性甲狀腺結節熱消融：只看「縮了幾成」夠嗎？｜ETJ 2026 導讀",
+    category: "endo",
+    accent: "teal",
+    status: "期刊導讀・保留原圖",
+    description:
+      "European Thyroid Journal 2026 敘述性回顧導讀：RFA、雷射、微波消融後，體積縮小率（VRR）≥50% 只是操作門檻；整理選病人、療效預測因子、症狀與體積不一致時怎麼判讀、再生長定義，以及作者提出的四面向評估框架。保留原文圖 1–3 與表 1（附中文對照）。",
+    tags: ["甲狀腺結節", "熱消融", "RFA", "射頻消融", "雷射消融", "微波消融", "VRR", "再生長", "ThyPRO", "European Thyroid Journal", "2026"],
+    publicUrl: "https://thyroid-ablation-etj-2026.tsn4830.workers.dev/",
+    localUrl: "",
+    note: "附註：原文 CC BY 4.0（Cesareo R, et al. doi:10.1530/ETJ-26-0342）；敘述性回顧，非指引。",
+  },
+  {
     title: "40 本頂刊 AI 使用規則速查（2026）｜附官方政策查證勘誤",
     category: "methods",
     accent: "sage",

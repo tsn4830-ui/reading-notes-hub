@@ -179,6 +179,18 @@ const notes = [
   },
 
   {
+    title: "糖尿病照護資源缺口地圖",
+    category: "cardio",
+    accent: "sage",
+    status: "台灣健康圖譜・資源規劃",
+    description: "從全國 22 縣市或台中 29 區選兩地，對照每千名糖尿病就醫者、每萬名居民的方案院所數。可篩選低於基準的地區，在街道或航照上查看醫院、診所與方案衛生所，並匯出比較表。",
+    note: "2026 年方案名冊、2025 年底人口及 2024 年就醫統計分年標示。相對差異供規劃查核，實際照護量能仍須另行評估。",
+    tags: ["糖尿病", "照護資源", "缺口地圖", "院所密度", "縣市比較", "台中", "高齡人口", "醫療管理"],
+    publicUrl: "https://radar.drtsengshihting.com/console/care-gap/",
+    localUrl: "",
+  },
+
+  {
     title: "全國糖尿病照護距離地圖",
     category: "cardio",
     accent: "sage",

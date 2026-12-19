@@ -722,6 +722,18 @@ const notes = [
     publicUrl: "https://oral.drtsengshihting.com/",
     localUrl: "../np-oral-prep/index.html",
   },
+  {
+    title: "內分泌暨新陳代謝　考前總複習",
+    category: "tools",
+    accent: "cranberry",
+    status: "兩小時複習課",
+    description:
+      "為內科專科護理師甄審筆試準備的內分泌／新陳代謝兩小時複習：九個主題依 110–115 年度出題頻率排序，47 題考古題可直接點選作答、作答後展開逐選項說明、關鍵陷阱與詳解，另有 DKA/HHS 對照、住院血糖目標、降血糖藥一頁對照與兩張高頻陷阱總表。指引數據已更新到 ADA Standards of Care in Diabetes—2027。",
+    tags: ["專科護理師", "考前複習", "內分泌", "新陳代謝", "DKA", "ADA 2027", "考古題"],
+    note: "附註：題目與標準答案取自衛福部公告試題；中文整理與教學頁為本站自撰。ADA 官方圖表受授權限制，課堂播放原圖，網頁版只標註是哪一張並附官方下載連結。",
+    publicUrl: "https://np.drtsengshihting.com/review/",
+    localUrl: "../np-exam-prep/review/index.html",
+  },
 ];
 
 notes.sort((a, b) => Number(Boolean(b.publicUrl)) - Number(Boolean(a.publicUrl)));

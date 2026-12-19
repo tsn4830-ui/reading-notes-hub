@@ -1,5 +1,17 @@
 const notes = [
   {
+    title: "AI Agent × 實證醫學｜Meta-Pipe 課堂複習",
+    category: "methods",
+    accent: "sage",
+    status: "私人課堂筆記",
+    description: "2026 年 12 月 19 日課程，從臨床研究問題、網絡統合分析到 Meta-Pipe 研究流程。共 42 個單元，可搜尋主題並記錄複習進度。",
+    tags: ["Meta-Pipe", "AI Agent", "實證醫學", "EBM", "網絡統合分析", "NMA", "2026/12/19"],
+    publicUrl: "",
+    localUrl: "",
+    privateUrl: "https://meta-pipe-ebm-study.richtin.chatgpt.site",
+    privateNote: "請使用建立這份筆記的 ChatGPT 帳號登入。",
+  },
+  {
     title: "良性甲狀腺結節熱消融：只看「縮了幾成」夠嗎？｜ETJ 2026 導讀",
     category: "endo",
     accent: "teal",

@@ -1,5 +1,17 @@
 const notes = [
   {
+    title: "運動心臟學指引查詢",
+    category: "cardio",
+    accent: "cranberry",
+    status: "指引查詢・繁中重點",
+    description:
+      "2025 AHA/ACC 心血管異常競技運動員參賽科學聲明與 ACSM Task Force 1–11 的繁體中文重點查詢：支援中英文搜尋、依疾病標籤篩選，每則附原文連結。",
+    tags: ["運動心臟學", "競技運動員", "參賽資格", "AHA/ACC", "ACSM", "Task Force", "心肌病變", "心律不整", "猝死", "2025"],
+    publicUrl: "https://sports.drtsengshihting.com/",
+    localUrl: "",
+    note: "附註：重點整理供臨床查閱與教學，個案判斷請以原始科學聲明全文為準。",
+  },
+  {
     title: "中醫醫療糾紛與併發症查詢｜文獻、判決、新聞",
     category: "tools",
     accent: "teal",

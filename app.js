@@ -782,6 +782,17 @@ const notes = [
     publicUrl: "https://np.drtsengshihting.com/review/",
     localUrl: "../np-exam-prep/review/index.html",
   },
+  {
+    title: "糖尿病暨內分泌進修雷達",
+    category: "tools",
+    accent: "sage",
+    status: "14 個學會・每 6 小時同步",
+    description:
+      "免登入查詢台灣 14 個內分泌、糖尿病、衛教 CDE、共照網、骨鬆、肥胖、老年、腎臟、內科與婦產科學會課程及國際年會；支援四排即時篩選、跨學會學分整併、妊娠糖尿病（GDM）認證篩選、24 檔分類醫學會 Podcast 與指定學會 Email 快報（每 6 小時自動同步）。",
+    tags: ["糖尿病", "內分泌", "繼續教育", "妊娠糖尿病認證", "共照網", "Podcast", "Cloudflare"],
+    publicUrl: "https://endo-course-radar.tsn4830.workers.dev",
+    localUrl: "",
+  },
 ];
 
 notes.sort((a, b) => Number(Boolean(b.publicUrl)) - Number(Boolean(a.publicUrl)));

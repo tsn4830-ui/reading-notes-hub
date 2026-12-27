@@ -239,6 +239,18 @@ const notes = [
   },
 
   {
+    title: "臺中 29 區糖尿病照護最佳設點模擬",
+    category: "cardio",
+    accent: "sage",
+    status: "台灣健康圖譜・設點模擬",
+    description: "臺中若多一家糖尿病方案院所，哪裡能讓最多人及時抵達？在 22,613 個候選路口中比較新增涵蓋人口，查看增設前後的車程與各里人數。可從資源缺口地圖帶入兩區，調整車程門檻、優先涵蓋長者，並分享情境或匯出 CSV。",
+    note: "依 2025 年底戶籍人口及 2026 年院所與道路資料試算。結果代表新增涵蓋的居民，不能推算糖尿病患者數或來診量。",
+    tags: ["臺中市", "台中29區", "糖尿病", "最佳設點", "車程分析", "人口格網", "LBS", "資源規劃"],
+    publicUrl: "https://radar.drtsengshihting.com/console/care-gap/siting/",
+    localUrl: "",
+  },
+
+  {
     title: "全國糖尿病照護距離地圖",
     category: "cardio",
     accent: "sage",

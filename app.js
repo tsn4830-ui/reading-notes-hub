@@ -805,6 +805,17 @@ const notes = [
     publicUrl: "https://endo-course-radar.tsn4830.workers.dev",
     localUrl: "",
   },
+  {
+    title: "國人營養諮詢與保健食品過量檢核站",
+    category: "tools",
+    accent: "gold",
+    status: "DRIs 第八版・AI 瓶身辨識",
+    description:
+      "整合衛福部國健署 DRIs 第八版 10 大營養素個人化計算與第九版草案重點，並支援手機拍照 AI OCR 辨識保健品營養標示、28 款門診常見保健品快選、跨瓶 UL 超標與慢病處方藥紅旗檢核，及一鍵產出病人衛教單與 QR Code。",
+    tags: ["營養諮詢", "DRIs", "保健食品", "過量檢核", "藥食交互作用", "AI OCR", "Cloudflare"],
+    publicUrl: "https://nutrition-checker.tsn4830.workers.dev",
+    localUrl: "",
+  },
 ];
 
 notes.sort((a, b) => Number(Boolean(b.publicUrl)) - Number(Boolean(a.publicUrl)));

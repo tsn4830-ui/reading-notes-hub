@@ -191,6 +191,18 @@ const notes = [
   },
 
   {
+    title: "台灣健康圖譜・中醫就診與資源地圖",
+    category: "cardio",
+    accent: "sage",
+    status: "中醫利用與人力",
+    description: "2025 年有多少人看過中醫？比較 22 縣市的健保中醫就診人數、人次、就診率與糖尿病申報，並查看高齡人口和中醫師密度。",
+    note: "可查詢中醫醫院、設有中醫科的醫院及診所位置。臺中 29 區可比人力與院所，中醫就診人數列全市合計。",
+    tags: ["中醫", "中醫師", "中醫院所", "就診人數", "糖尿病", "高齡人口", "醫療資源", "22 縣市", "台中 29 區", "健保", "2025"],
+    publicUrl: "https://radar.drtsengshihting.com/console/tcm/",
+    localUrl: "",
+  },
+
+  {
     title: "營養與代謝參照・縣市環境與肥胖比較",
     category: "cardio",
     accent: "sage",

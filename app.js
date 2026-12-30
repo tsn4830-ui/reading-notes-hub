@@ -839,6 +839,19 @@ const notes = [
     publicUrl: "https://nutrition-checker.tsn4830.workers.dev",
     localUrl: "",
   },
+  {
+    title: "統計學讀書站（生物統計自學）",
+    category: "methods",
+    accent: "blue",
+    status: "11 階段・37 單元",
+    description:
+      "生物統計自學用的讀書站：依教材順序排成 11 階段、37 單元，每個單元附原始教材連結與提問區。",
+    tags: ["生物統計", "統計學", "自學", "讀書站", "提問區"],
+    privateNote: "需密碼登入，僅供本人使用。",
+    privateUrl: "https://stats.drtsengshihting.com",
+    publicUrl: "",
+    localUrl: "",
+  },
 ];
 
 notes.sort((a, b) => Number(Boolean(b.publicUrl)) - Number(Boolean(a.publicUrl)));

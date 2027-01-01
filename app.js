@@ -202,6 +202,18 @@ const notes = [
   },
 
   {
+    title: "台灣健康圖譜・失智症照護地圖",
+    category: "guideline",
+    accent: "teal",
+    status: "失智症需求與照護資源",
+    description: "並排比較全國 22 縣市的失智症推估、診斷比率及共照服務量。切換臺中 29 區，查看分齡推估、共照中心與社區據點。",
+    note: "2024 年縣市診斷紀錄、2025 年人口推估與 2026 年機構名冊分開標示。提供服務地址、原始資料與 CSV 匯出。",
+    tags: ["失智症", "失智照護", "認知症", "失智登錄", "共照中心", "長照", "團體家屋", "高齡", "臺中 29 區", "台中", "健康圖譜", "神經內科"],
+    publicUrl: "https://radar.drtsengshihting.com/console/dementia/",
+    localUrl: "",
+  },
+
+  {
     title: "台灣健康圖譜・西醫院所與慢性病照護",
     category: "cardio",
     accent: "blue",
